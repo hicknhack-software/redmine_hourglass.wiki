@@ -1,3 +1,16 @@
 Welcome to the Redmine Hourglass wiki!
 
-On these pages we try to explain the main concepts behind the plugin, choose a category from the side and get started!
+The Plugin is intended to help us create invoices for customers. This requires the separation of time that was spent and time that is booked. Only booked times can be billed.
+
+On these pages we try to explain the main concepts behind the plugin, choose a category and get started!
+
+* [[Available Views]]
+* [[Permissions]]
+* [[Plugin Settings]]
+
+
+* [[Time Trackers]]
+* [[Time Logs]]
+* [[Time Bookings]]
+
+
