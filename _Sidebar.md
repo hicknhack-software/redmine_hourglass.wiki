@@ -1,6 +1,0 @@
-* [[Overview]]
-* [[Time Trackers]]
-* [[Time Logs]]
-* [[Bookings]]
-* [[Permissions]]
-* [[Settings]]
