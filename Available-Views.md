@@ -1,4 +1,4 @@
-This Plugin consists of a new main menu called "Time tracking" with 4 sub sections containing overview, bookings, time logs and running trackers. There is also a start / stop button for the current running time tracker right beside the account menu. 
+This Plugin consists of a new main menu called "Time tracking" with 4 sub sections containing overview, bookings, time logs and running trackers. There is also a start / stop button for the current running time tracker right beside the account menu and an integration in the issue views for starting and stopping the timer. 
 
 #### Overview
 
