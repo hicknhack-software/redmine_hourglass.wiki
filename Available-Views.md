@@ -9,12 +9,12 @@ Below that form you will see lists of your own [[time logs|Time-Logs]] and your 
 
 #### Bookings
 
-The Bookings Tab display not just your own [[bookings|Bookings]], but all of them if you have [[permssions|Permissions]] to see them. Otherwise its just the same list like the one on the overview tab with the possibility to use redmine queries.
+The Bookings Tab display not just your own [[time bookings|Time-Bookings]], but all of them if you have [[permissions|Permissions]] to see them. Otherwise its just the same list like the one on the overview tab with the possibility to use redmine queries.
 
 #### Time Logs
 
-The Time Logs Tab display not just your own [[time logs|Time-Logs]], but all of them if you have [[permssions|Permissions]] to see them. Otherwise its just the same list like the one on the overview tab with the possibility to use redmine queries.
+The Time Logs Tab display not just your own [[time logs|Time-Logs]], but all of them if you have [[permissions|Permissions]] to see them. Otherwise its just the same list like the one on the overview tab with the possibility to use redmine queries.
 
 #### Running Trackers
 
-This tab display all currently active [[time trackers|Time-Trackers]], if you have the [[permssions|Permissions]] to see them. Otherwise it shows your own active tracker. The main purpose of this tab is viewing active [[time trackers|Time-Trackers]] with the option to edit or delete them. You can also use redmine queries here.
+This tab display all currently active [[time trackers|Time-Trackers]], if you have the [[permissions|Permissions]] to see them. Otherwise it shows your own active tracker. The main purpose of this tab is viewing active [[time trackers|Time-Trackers]] with the option to edit or delete them. You can also use redmine queries here.
