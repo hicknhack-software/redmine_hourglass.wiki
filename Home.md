@@ -13,4 +13,4 @@ On these pages we try to explain the main concepts behind the plugin, choose a c
 * [[Time Logs]]
 * [[Time Bookings]]
 
-
+This plugin also offers an api to use from external clients, we are working on an documentation for this. Until this is done, feel free to look at the controllers in the [hourglass](app/controllers/hourglass) directory.
