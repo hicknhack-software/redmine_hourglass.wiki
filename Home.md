@@ -13,4 +13,4 @@ On these pages we try to explain the main concepts behind the plugin, choose a c
 * [[Time Logs]]
 * [[Time Bookings]]
 
-This plugin also offers an api to use from external clients, we are working on an documentation for this. Until this is done, feel free to look at the controllers in the [hourglass](https://github.com/hicknhack-software/redmine_hourglass/tree/master/app/controllers/hourglass) directory.
+This plugin also offers an api to use from external clients, you can access the documentation from the plugin settings. You can also take a look at the controllers in the [hourglass](https://github.com/hicknhack-software/redmine_hourglass/tree/master/app/controllers/hourglass) directory to get an understanding on how it works. If you find any issues, let us now [here](https://github.com/hicknhack-software/redmine_hourglass/issues).
