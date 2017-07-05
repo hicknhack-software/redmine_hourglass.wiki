@@ -1,5 +1,5 @@
 The following permissions are available for you to assign to your roles.
-* Track time - Allows to start and stop time trackers as well as editing them partially (no start and stop). It basically allows to use the overview page without the booking features.
+* Track time - Allows to start and stop time trackers as well as editing them partially (no start and stop). You are also allowed to cancel time tracking. It basically allows to use the overview page without the booking features.
 * View tracked time - Allows to use the time logs and time trackers view and shows time log and time trackers of everyone. 
 * View tracked time - Same as above but limited to own records.
 * Edit tracked time - Allows to change time trackers and time logs completely, which means it allows to change the start and stop of records. (_Note: This permission itself doesn't allow to  view records_)
