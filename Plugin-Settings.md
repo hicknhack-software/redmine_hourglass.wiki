@@ -14,3 +14,9 @@ The following settings are only available for global configuration.
 * __Show global start/stop menu?__ - Disable this, if you don't want to have the global start/stop link besides the account menu.
 
 In the settings you are also able to import data from the old redmine time tracker.
+
+From here you can also access the API Documentation. The base file for the documentation is already placed in the git repository at `swagger/v1/swagger.json`. If this file is missing or you get an error message on the api documentation page that it is outdated, do the following (It is advisable to do this on a local copy and not on your production system):
+* `bundle install --with test`
+* `rake db:migrate RAILS_ENV=test`
+* `rake redmine:plugins:hourglass:api_docs`
+* Afterwards move the generated swagger.json file at the appropriate place in your production system.
