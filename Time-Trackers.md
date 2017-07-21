@@ -5,4 +5,4 @@ There can only be __one__ active time tracker per user. The time tracker is alwa
 
 Besides stopping the timer the stop button does one of two actions depending whether there is a project selected or not. If there is no project selected, only a [[time log|Time-Logs]] will be generated according the information of the time tracker. The other case also generates a [[time booking|Time-Bookings]] for all the logged time of the [[timelog|Time-Logs]].
 
-If you jave disable the sum only rounding you will have an additional checkbox called round. With this you can control, if the current time tracker will be rounded on stopping. This affects only the [time booking|Time-Bookings]. Time logs are always the exact time you tracked (ignoring seconds). See the [settings|Plugin-Settings] for details about the rounding.
+If you have disabled sum only rounding you will have an additional checkbox called round. With this you can control whether the current time tracker will be rounded on stopping. This affects only the [time booking|Time-Bookings]. Time logs are always the exact time you tracked (ignoring seconds). See the [settings|Plugin-Settings] for details about the rounding.
